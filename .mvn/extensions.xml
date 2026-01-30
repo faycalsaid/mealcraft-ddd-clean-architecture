@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions>
+    <extension>
+        <!-- https://github.com/maven-turbo-reactor/maven-turbo-builder -->
+        <groupId>com.github.seregamorph</groupId>
+        <artifactId>maven-turbo-builder</artifactId>
+        <version>0.12</version>
+    </extension>
+</extensions>
